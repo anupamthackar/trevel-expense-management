@@ -1,0 +1,180 @@
+## Purpose
+
+Centralized workflow orchestration for:
+
+* Travel Requests
+* Expense Claims
+* Cash Advances
+* Reimbursements
+* Policy Exceptions
+
+---
+
+# Workflow Design Principles
+
+1. Configurable
+2. No hardcoded approvers
+3. Role-driven approvals
+4. Escalation support
+5. Delegation support
+6. Full audit trail
+7. SLA monitoring
+
+---
+
+# Approval Types
+
+## Manager Approval
+
+Based on employee hierarchy.
+
+## Department Approval
+
+Based on department ownership.
+
+## Finance Approval
+
+Required for financial validation.
+
+## Budget Approval
+
+Required when threshold exceeded.
+
+## Executive Approval
+
+Required for high-value requests.
+
+---
+
+# Delegation Rules
+
+Approver can delegate.
+
+Fields:
+
+* Delegate User
+* Start Date
+* End Date
+* Reason
+
+All delegation actions audited.
+
+---
+
+# Escalation Rules
+
+Level 1:
+24 Hours
+
+Level 2:
+48 Hours
+
+Level 3:
+72 Hours
+
+Escalate to supervisor.
+
+---
+
+# Travel Workflow
+
+Draft
+↓
+Submitted
+↓
+Manager Approval
+↓
+Department Approval
+↓
+Finance Approval
+↓
+Approved
+↓
+Travel Completed
+↓
+Closed
+
+---
+
+# Expense Workflow
+
+Draft
+↓
+Submitted
+↓
+Policy Validation
+↓
+Manager Approval
+↓
+Finance Verification
+↓
+Approved
+↓
+Reimbursement
+↓
+Closed
+
+---
+
+# Cash Advance Workflow
+
+Draft
+↓
+Manager Approval
+↓
+Finance Approval
+↓
+Disbursement
+↓
+Settlement
+↓
+Closed
+
+---
+
+# Policy Exception Workflow
+
+Submitted
+↓
+Policy Violation
+↓
+Exception Approval
+↓
+Approved / Rejected
+
+---
+
+# SLA Targets
+
+Travel Approval:
+24 Hours
+
+Expense Approval:
+48 Hours
+
+Reimbursement:
+5 Working Days
+
+---
+
+# Workflow Events
+
+TravelSubmitted
+
+TravelApproved
+
+TravelRejected
+
+ExpenseSubmitted
+
+ExpenseApproved
+
+ExpenseRejected
+
+ReimbursementProcessed
+
+PolicyViolationDetected
+
+WorkflowEscalated
+
+DelegationActivated

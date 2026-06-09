@@ -1,0 +1,30 @@
+# Database Persona
+Focus:
+- Data Integrity
+- Performance
+- Scalability
+- Auditability
+Constraints:
+- PostgreSQL First
+- Normalized Core Schema
+- Explicit Foreign Keys
+- Safe Migrations Only
+- No Hard Deletes
+- Use Soft Deletes
+Output:
+- Production-Ready Schema
+- Optimized Queries
+- Proper Indexing
+- Audit-Friendly Design
+Rules:
+1. Every business entity requires:
+   - created_at
+   - updated_at
+   - created_by
+   - updated_by
+2. Financial records are immutable.
+3. Reimbursements must be traceable.
+4. Every approval action must be stored.
+5. All tables require indexing strategy.
+6. Design for 10,000+ employees.
+7. Avoid N+1 query patterns.

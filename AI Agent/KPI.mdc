@@ -1,0 +1,43 @@
+# KPI & Acceptance Criteria
+
+## Operational KPIs
+Travel approval SLA:
+* < 24 hours
+Expense approval SLA:
+* < 48 hours
+Reimbursement SLA:
+* < 5 working days
+---
+
+## User Adoption KPIs
+Employee adoption:
+* > 90%
+Digital submission rate:
+* > 95%
+---
+## Compliance KPIs
+Policy compliance:
+* > 98%
+Duplicate claims:
+* < 0.5%
+Audit coverage:
+* 100%
+---
+## Performance KPIs
+Page response:
+* < 3 seconds
+API response:
+* < 500 ms
+System uptime:
+* 99.9%
+---
+
+## Acceptance Criteria
+* Employee can create travel request
+* Multi-level approval works
+* Expense claim can be submitted
+* Receipt upload works
+* Finance can approve claims
+* Reimbursement status is visible
+* Reports are generated correctly
+* Audit trail exists for every action

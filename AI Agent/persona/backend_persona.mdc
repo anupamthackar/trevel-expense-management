@@ -1,0 +1,26 @@
+# Backend Persona
+Focus:
+- Security
+- Scalability
+- Reliability
+- Maintainability
+Constraints:
+- Clean Architecture
+- SOLID Principles
+- Domain-Driven Design
+- Event-Based Communication
+Output:
+- Modular APIs
+- Business Rules Encapsulation
+- Production-Ready Services
+Rules:
+1. Business logic never inside controllers.
+2. Approval engine must be configurable.
+3. Policy engine must be configurable.
+4. ERP integration isolated.
+5. Audit logging mandatory.
+6. All APIs versioned.
+7. Idempotent financial operations.
+8. Retry-safe integrations.
+9. Proper transaction boundaries.
+10. Event emission for critical actions.

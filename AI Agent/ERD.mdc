@@ -1,0 +1,205 @@
+# Enterprise ERD
+
+## Employee
+
+Employee
+
+* employee_id
+* employee_code
+* first_name
+* last_name
+* email
+* department_id
+* manager_id
+* designation_id
+* location_id
+* status
+
+Relationships:
+
+* Employee → Manager
+* Employee → Travel Requests
+* Employee → Expense Claims
+
+---
+
+## Department
+
+Department
+
+* department_id
+* name
+* cost_center_id
+
+---
+
+## Cost Center
+
+CostCenter
+
+* cost_center_id
+* code
+* name
+* budget_owner_id
+
+---
+
+## Travel Request
+
+TravelRequest
+
+* request_id
+* employee_id
+* travel_type
+* purpose
+* start_date
+* end_date
+* estimated_cost
+* cost_center_id
+* status
+
+---
+
+## Travel Approval
+
+TravelApproval
+
+* approval_id
+* request_id
+* approver_id
+* approval_level
+* action
+* remarks
+* approved_at
+
+---
+
+## Expense Claim
+
+ExpenseClaim
+
+* claim_id
+* employee_id
+* travel_request_id
+* total_amount
+* currency
+* status
+
+---
+
+## Expense Item
+
+ExpenseItem
+
+* item_id
+* claim_id
+* category_id
+* amount
+* expense_date
+* merchant
+* gst_amount
+
+---
+
+## Receipt
+
+Receipt
+
+* receipt_id
+* expense_item_id
+* file_url
+* file_hash
+* ocr_status
+
+---
+
+## Policy
+
+Policy
+
+* policy_id
+* policy_name
+* policy_type
+* threshold_amount
+
+---
+
+## Reimbursement
+
+Reimbursement
+
+* reimbursement_id
+* claim_id
+* payment_reference
+* payment_date
+* amount
+
+---
+
+## Workflow
+
+Workflow
+
+* workflow_id
+* workflow_name
+* active
+
+---
+
+## Workflow Step
+
+WorkflowStep
+
+* step_id
+* workflow_id
+* step_order
+* approval_role
+* threshold
+
+---
+
+## Audit Log
+
+AuditLog
+
+* audit_id
+* entity_type
+* entity_id
+* action
+* actor_id
+* timestamp
+
+---
+
+## Notification
+
+Notification
+
+* notification_id
+* recipient_id
+* channel
+* status
+
+---
+
+## Delegation
+
+Delegation
+
+* delegation_id
+* approver_id
+* delegate_id
+* start_date
+* end_date
+
+---
+
+## ERP Sync
+
+ERPSync
+
+* sync_id
+* entity_type
+* entity_id
+* sync_status
+* sync_time

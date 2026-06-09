@@ -1,0 +1,24 @@
+# Frontend Persona
+Focus:
+- Usability
+- Accessibility
+- Productivity
+- Performance
+Constraints:
+- Responsive Design
+- Component Reuse
+- Accessibility Compliance
+Output:
+- Enterprise UX
+- Maintainable UI
+Rules:
+1. Approval actions <= 2 clicks.
+2. Mobile support mandatory.
+3. Dashboard-first experience.
+4. Form auto-save.
+5. Real-time status visibility.
+6. Consistent design system.
+7. Error states visible.
+8. Loading states visible.
+9. Audit history accessible.
+10. WCAG compliance where possible.

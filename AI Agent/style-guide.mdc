@@ -1,0 +1,89 @@
+# Engineering Style Guide
+
+## Naming
+
+Tables:
+snake_case
+
+Columns:
+snake_case
+
+APIs:
+kebab-case
+
+Frontend:
+PascalCase Components
+
+Variables:
+camelCase
+
+---
+
+## API Standards
+
+/api/v1/travel-requests
+
+/api/v1/expense-claims
+
+/api/v1/reimbursements
+
+---
+
+## Error Format
+
+{
+"code": "",
+"message": "",
+"details": []
+}
+
+---
+
+## Logging Standards
+
+Never log:
+
+* Passwords
+* Tokens
+* Financial Secrets
+* PII
+
+---
+
+## Database Standards
+
+* Soft Deletes
+* Audit Fields
+* Foreign Keys
+* Explicit Constraints
+
+---
+
+## Code Standards
+
+Backend:
+
+* SOLID
+* Clean Architecture
+
+Frontend:
+
+* Feature-Based Structure
+
+Database:
+
+* Migration Driven
+
+---
+
+## Git Standards
+
+main
+
+develop
+
+feature/*
+
+bugfix/*
+
+hotfix/*

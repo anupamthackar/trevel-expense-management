@@ -1,0 +1,60 @@
+# Deployment Strategy
+
+## Environments
+
+Local
+
+Development
+
+QA
+
+UAT
+
+Production
+
+---
+
+## CI/CD
+
+Pull Request
+
+Code Review
+
+Static Analysis
+
+Tests
+
+Deploy
+
+---
+
+## Rollback
+
+Blue-Green Deployment
+
+---
+
+## Infrastructure
+
+Frontend:
+CDN
+
+Backend:
+Containerized Services
+
+Database:
+Managed PostgreSQL
+
+Cache:
+Redis
+
+Storage:
+Object Storage
+
+---
+
+## DR
+
+RPO: 15 Minutes
+
+RTO: 1 Hour

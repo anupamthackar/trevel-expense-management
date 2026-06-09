@@ -1,0 +1,106 @@
+# Security Requirements
+
+## Authentication
+
+Supported:
+
+* SSO
+* Azure AD
+* Okta
+* SAML
+* OAuth2
+
+No local passwords preferred.
+
+---
+
+## Authorization
+
+RBAC Model
+
+Roles:
+
+Employee
+
+Manager
+
+Department Head
+
+Finance
+
+HR
+
+Admin
+
+Auditor
+
+---
+
+## Data Protection
+
+Encryption In Transit:
+TLS 1.3
+
+Encryption At Rest:
+AES-256
+
+---
+
+## Audit Logging
+
+Track:
+
+* Login
+* Logout
+* Approval
+* Rejection
+* Policy Override
+* Reimbursement Action
+
+Audit logs cannot be edited.
+
+---
+
+## Receipt Security
+
+Allowed Types:
+
+* PDF
+* JPG
+* PNG
+
+Virus Scan Required
+
+---
+
+## Fraud Prevention
+
+Duplicate Receipt Detection
+
+Duplicate Claim Detection
+
+Policy Violation Detection
+
+Abnormal Claim Detection
+
+---
+
+## Compliance
+
+GDPR Ready
+
+SOC2 Ready
+
+ISO27001 Ready
+
+---
+
+## Security Testing
+
+SAST
+
+DAST
+
+Dependency Scanning
+
+Penetration Testing
