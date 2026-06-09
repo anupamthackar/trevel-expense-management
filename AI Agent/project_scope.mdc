@@ -1,0 +1,281 @@
+# project_scope.mdc
+
+# Purpose
+
+Define project boundaries before requirements and implementation begin.
+
+This document prevents scope creep, misaligned expectations, unnecessary features, and AI-generated assumptions.
+
+---
+
+# Project Information
+
+Project Name:
+
+Enterprise Employee Travel & Expense Management System
+
+Project Type:
+
+Enterprise Internal Business Application
+
+Project Category:
+
+Travel Management
+Expense Management
+Approval Workflow
+Financial Operations
+
+---
+
+# Business Goal
+
+Create a centralized platform to manage:
+
+* Travel Requests
+* Travel Approvals
+* Expense Claims
+* Reimbursements
+* Policy Compliance
+* Reporting
+
+for 10,000+ employees across multiple locations.
+
+---
+
+# In Scope
+
+## Employee Management
+
+* Employee Profile Sync
+* Employee Hierarchy Sync
+* Department Mapping
+* Cost Center Mapping
+
+---
+
+## Travel Management
+
+* Travel Request Creation
+* Travel Request Tracking
+* Travel Approval Workflow
+* Travel Cancellation
+
+---
+
+## Expense Management
+
+* Expense Claim Submission
+* Receipt Upload
+* Expense Categories
+* Multi-Currency Support
+* GST Handling
+
+---
+
+## Approval Management
+
+* Multi-Level Approvals
+* Delegation
+* Escalation
+* Approval History
+
+---
+
+## Finance Operations
+
+* Expense Verification
+* Reimbursement Processing
+* Cost Allocation
+* Budget Validation
+
+---
+
+## Reporting
+
+* Employee Reports
+* Department Reports
+* Finance Reports
+* Compliance Reports
+* Audit Reports
+
+---
+
+## Security
+
+* RBAC
+* SSO
+* Audit Logging
+* Data Encryption
+
+---
+
+## Integrations
+
+* HRMS
+* ERP
+* Email
+* SMS
+
+---
+
+# Out Of Scope
+
+The following are NOT part of Phase 1.
+
+## Travel Booking
+
+Excluded:
+
+* Flight Booking
+* Hotel Booking
+* Visa Processing
+
+Reason:
+
+Can be integrated later.
+
+---
+
+## Corporate Card Management
+
+Excluded
+
+Reason:
+
+Separate financial domain.
+
+---
+
+## Payroll Processing
+
+Excluded
+
+Reason:
+
+ERP responsibility.
+
+---
+
+## AI Fraud Detection
+
+Excluded
+
+Reason:
+
+Future enhancement.
+
+---
+
+## Mobile Applications
+
+Excluded
+
+Reason:
+
+Phase 2 roadmap.
+
+Responsive web only.
+
+---
+
+# Assumptions
+
+1. HRMS already exists.
+2. ERP already exists.
+3. Employee hierarchy available.
+4. Cost centers available.
+5. Organization policies documented.
+6. SSO provider available.
+
+---
+
+# Constraints
+
+## Technical
+
+* PostgreSQL
+* REST APIs
+* Cloud Deployment
+* Modular Architecture
+
+---
+
+## Security
+
+* Audit Trail Mandatory
+* RBAC Mandatory
+* Encryption Mandatory
+
+---
+
+## Business
+
+* Approval workflows configurable.
+* No hardcoded approvers.
+* Reimbursement process auditable.
+
+---
+
+# Success Definition
+
+Project considered successful when:
+
+* Travel requests digitized.
+* Expense claims digitized.
+* Approval workflow automated.
+* Reimbursement lifecycle tracked.
+* Audit requirements satisfied.
+* ERP integration operational.
+* 90%+ employee adoption achieved.
+
+---
+
+# Risks
+
+## Scope Creep
+
+Mitigation:
+Strict scope governance.
+
+---
+
+## ERP Integration Delays
+
+Mitigation:
+Integration contract defined early.
+
+---
+
+## Policy Ambiguity
+
+Mitigation:
+Business rule workshop before development.
+
+---
+
+## User Adoption
+
+Mitigation:
+Training and pilot rollout.
+
+---
+
+# Future Scope
+
+Phase 2
+
+* Mobile App
+* OCR Receipt Processing
+* Travel Booking Integration
+* AI Fraud Detection
+* Corporate Card Integration
+
+---
+
+# Scope Governance Rules
+
+1. Any requirement outside this document requires approval.
+2. Features marked "Out Of Scope" cannot be implemented without change request.
+3. PRD cannot contradict Project Scope.
+4. Architecture cannot introduce out-of-scope features.
+5. AI agents must follow this file before generating requirements or code.

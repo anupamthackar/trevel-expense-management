@@ -1,43 +1,69 @@
-# KPI & Acceptance Criteria
+# KPI.mdc
 
-## Operational KPIs
-Travel approval SLA:
-* < 24 hours
-Expense approval SLA:
-* < 48 hours
-Reimbursement SLA:
-* < 5 working days
+## Functional KPIs
+
+Travel Request Success Rate
+Target: > 99%
+
+Expense Submission Success Rate
+Target: > 99%
+
+Approval Completion Rate
+Target: > 95%
+
 ---
 
-## User Adoption KPIs
-Employee adoption:
-* > 90%
-Digital submission rate:
-* > 95%
----
-## Compliance KPIs
-Policy compliance:
-* > 98%
-Duplicate claims:
-* < 0.5%
-Audit coverage:
-* 100%
----
 ## Performance KPIs
-Page response:
-* < 3 seconds
-API response:
-* < 500 ms
-System uptime:
-* 99.9%
+
+Page Load Time
+Target: < 3 Seconds
+
+API Response Time
+Target: < 500 ms
+
+---
+
+## Reliability KPIs
+
+System Uptime
+Target: 99.9%
+
+Data Accuracy
+Target: 99.99%
+
+---
+
+## Security KPIs
+
+Unauthorized Access Incidents
+Target: 0
+
+Audit Log Coverage
+Target: 100%
+
+---
+
+## User Experience KPIs
+
+Employee Adoption
+Target: > 90%
+
+Approval SLA
+Target: < 24 Hours
+
+Expense Approval SLA
+Target: < 48 Hours
+
+Reimbursement SLA
+Target: < 5 Working Days
+
 ---
 
 ## Acceptance Criteria
-* Employee can create travel request
-* Multi-level approval works
-* Expense claim can be submitted
-* Receipt upload works
-* Finance can approve claims
-* Reimbursement status is visible
-* Reports are generated correctly
-* Audit trail exists for every action
+
+* Travel request lifecycle completed.
+* Expense claim lifecycle completed.
+* Approval workflow operational.
+* Reimbursement workflow operational.
+* Audit logs generated for all actions.
+* Reports generated successfully.
